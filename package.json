@@ -6,6 +6,9 @@
   "scripts": {
     "start": "node index.js"
   },
+  "dependencies": {
+    "@timeweb-mcp-test/this-package-does-not-exist": "^9.9.9"
+  },
   "engines": {
     "node": ">=18"
   }
